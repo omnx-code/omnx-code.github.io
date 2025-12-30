@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel Eniola Olutekunbi | Software Engineering Student</title>
+
+    <style>
+        :root {
+            --dark: #0f172a;
+            --light: #e5e7eb;
+            --primary: #38bdf8;
+            --secondary: #38bdf8;
+            --card: #1e293b;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.8;
+        }
+
+        /* HERO */
+        .hero {
+            padding: 5rem 1.5rem;
+            text-align: center;
+            background: radial-gradient(circle at top, #1e293b, #020617);
+        }
+
+        .hero h1 {
+            font-size: clamp(2.4rem, 5vw, 3.5rem);
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            opacity: 0.9;
+        }
+
+        /* MAIN */
+        main {
+            max-width: 1200px;
+            margin: auto;
+            padding: 2.5rem 1.5rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        section h2 {
+            font-size: 1.7rem;
+            color: var(--secondary);
+            margin-bottom: 1.2rem;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 1.8rem;
+            border-radius: 16px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.6rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(56, 189, 248, 0.15);
+            color: var(--primary);
+            padding: 0.35rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin: 0.3rem 0.4rem 0 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #020617;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 600px) {
+            .hero {
+                padding: 4rem 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Emmanuel Eniola Olutekunbi</h1>
+        <p>Software Engineering Student | Technology Enthusiast</p>
+    </div>
+
+    <main>
+
+        <!-- ABOUT -->
+        <section>
+            <h2>About Me</h2>
+            <div class="card">
+                <p>
+                    My name is <strong>Emmanuel Eniola Olutekunbi</strong>, an
+                    undergraduate <strong>Software Engineering student</strong>
+                    with a growing passion for software development and logical
+                    problem-solving.
+                </p>
+                <p>
+                    I enjoy learning how systems work, exploring new technologies,
+                    and developing skills that prepare me for real-world software
+                    engineering challenges.
+                </p>
+            </div>
+        </section>
+
+        <!-- ACADEMIC PROFILE -->
+        <section>
+            <h2>Academic Profile</h2>
+            <div class="grid">
+                <div class="card">
+                    <p><strong>Matric Number:</strong> BU23SEN1035</p>
+                    <p><strong>Programme:</strong> Software Engineering</p>
+                    <p><strong>Institution:</strong> Bowen University</p>
+                    <p><strong>Level:</strong> Undergraduate</p>
+                </div>
+                <div class="card">
+                    <p>
+                        My academic training focuses on programming fundamentals,
+                        software design principles, teamwork, and analytical thinking,
+                        which are essential skills for a successful software engineer.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNICAL SKILLS -->
+        <section>
+            <h2>Technical Skills</h2>
+            <div class="card">
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Git & GitHub</span>
+                <span class="badge">Problem Solving</span>
+                <span class="badge">Basic Programming Logic</span>
+            </div>
+        </section>
+
+        <!-- INTERESTS -->
+        <section>
+            <h2>Interests & Hobbies</h2>
+            <div class="grid">
+                <div class="card">
+                    <ul>
+                        <li>Badminton</li>
+                        <li>Technology exploration</li>
+                        <li>Programming practice</li>
+                        <li>Collaborative learning</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <p>
+                        Playing badminton has helped me develop discipline, focus,
+                        quick decision-making, and teamwork — qualities that are also
+                        valuable in software engineering projects.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAREER GOALS -->
+        <section>
+            <h2>Career Aspirations</h2>
+            <div class="card">
+                <p>
+                    My goal is to grow into a professional software engineer who
+                    designs efficient, secure, and scalable software solutions. I
+                    aspire to work in environments that encourage innovation,
+                    continuous learning, and collaboration.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section>
+            <h2>Contact & Online Presence</h2>
+            <div class="card">
+                <p>
+                    I am open to learning opportunities, collaborations, and academic
+                    discussions related to software engineering and technology.
+                </p>
+                <p><strong>GitHub:</strong> https://github.com/oddemmy</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        © 2025 Emmanuel Eniola Olutekunbi | Personal Website
+    </footer>
+
+</body>
+</html>
